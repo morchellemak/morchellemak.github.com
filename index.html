@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Miss MOUNDELE — Portfolio</title>
+  <meta name="description" content="Bonjour à tous et bienvenue dans l'univers de miss MOUNDELE ! Portfolio de MAKINDI MOUNDELE Grâce Morchelle." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- En-tête & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil">
+        
+          <span class="name">Miss MOUNDELE</span>
+          <span class="role">MAKINDI MOUNDELE Grâce Morchelle</span>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#presentation">Présentation</a></li>
+          <li><a href="#projets">Mes Projets</a></li>
+          <li><a href="#competences">Compétences</a></li>
+          <li><a class="cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Accueil (Hero) -->
+    <section id="accueil" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <span class="badge">✨ Bienvenue sur mon espace</span>
+          <h1 class="headline">Bonjour à tous et bienvenue dans l'univers de <span>miss MOUNDELE</span> !</h1>
+          <p class="subhead">
+            Je suis <strong>MAKINDI MOUNDELE Grâce Morchelle</strong>. Passionnée par le numérique et le relationnel, je vous invite à découvrir mon parcours entre la création de sites web, le déploiement Windows Server et la vente en boutique. Bonne lecture à vous !
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="#projets">Découvrir mes projets</a>
+            <a class="btn ghost" href="#contact">Me contacter</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="photo-card">
+            <img class="hero-photo" src="ma photo.jpeg" alt="MAKINDI MOUNDELE Grâce Morchelle">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Présentation -->
+    <section id="presentation" class="section">
+      <div class="container">
+        <h2 class="section-title">À propos de moi</h2>
+        <div class="card-box">
+          <p>
+            Coucou à tous ! Je m'appelle <strong>MAKINDI MOUNDELE Grâce Morchelle</strong>.jeune étudiante en L3 precisement en informatique de gestion, Polyvalente, dynamique et toujours prête à relever de nouveaux défis, j'allie des compétences techniques en informatique (création de sites web et administration Windows Server) à un solide sens du contact humain acquis grâce à mon expérience de vente en boutique.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Mes Projets -->
+    <section id="projets" class="section">
+      <div class="container">
+        <h2 class="section-title">Mes Projets & Réalisations</h2>
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Création de Sites Web</h3>
+            <p>Conception et développement de sites web modernes, esthétiques et adaptés aux ordinateurs comme aux téléphones mobiles.</p>
+            <span class="tag">HTML · CSS · JavaScript</span>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🖥️</div>
+            <h3>Déploiement Windows Server</h3>
+            <p>Téléchargement, installation complète et configuration de base d'un environnement serveur sous Windows Server.</p>
+            <span class="tag">Windows Server · Système</span>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🛍️</div>
+            <h3>Vente en Boutique</h3>
+            <p>Accueil chaleureux des clients, conseil personnalisé, mise en valeur des articles et gestion efficace des ventes en boutique.</p>
+            <span class="tag">Commerce · Relation Client</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section">
+      <div class="container">
+        <h2 class="section-title">Mes Compétences</h2>
+        <div class="grid-2">
+          <div class="card-box">
+            <h3>Informatique & Web</h3>
+            <ul class="skill-list">
+              <li><span>Création de sites Web (HTML, CSS, JS)</span> <strong>90%</strong></li>
+              <li><span>Téléchargement & Installation Windows Server</span> <strong>85%</strong></li>
+              <li><span>Outils bureautiques & Internet</span> <strong>95%</strong></li>
+            </ul>
+          </div>
+
+          <div class="card-box">
+            <h3>Commerce & Savoir-être</h3>
+            <ul class="skill-list">
+              <li><span>Vente en boutique & Conseil client</span> <strong>95%</strong></li>
+              <li><span>Accueil, écoute & Communication</span> <strong>95%</strong></li>
+              <li><span>Organisation & Polyvalence</span> <strong>90%</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Carte 1 : Création de Sites Web -->
+<div class="project-card">
+  <div class="project-icon">🌐</div>
+  <h3>Création de Sites Web</h3>
+  <p>Conception et développement de sites web modernes, esthétiques et adaptés aux ordinateurs comme aux téléphones mobiles.</p>
+  <span class="tag">HTML · CSS · JavaScript</span>
+
+  <button onclick="basculerDetail('detail-web', this)" class="btn-projet">
+    Voir les détails
+  </button>
+  <div id="detail-web" class="projet-details" style="display: none;">
+    <p><strong>Ce que je réalise :</strong></p>
+    <ul>
+      <li>Structuration de pages web sémantiques en <strong>HTML5</strong>.</li>
+      <li>Mise en page moderne et responsive (ordinateur, tablette, mobile) avec <strong>CSS3</strong>.</li>
+      <li>Ajout d'interactions dynamiques (menus, boutons interactifs, formulaires) en <strong>JavaScript</strong>.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Carte 2 : Déploiement Windows Server -->
+<div class="project-card">
+  <div class="project-icon">🖥️</div>
+  <h3>Déploiement Windows Server</h3>
+  <p>Téléchargement, installation complète et configuration de base d'un environnement serveur sous Windows Server.</p>
+  <span class="tag">Windows Server · Système</span>
+
+  <button onclick="basculerDetail('detail-windows', this)" class="btn-projet">
+    Voir les détails
+  </button>
+  <div id="detail-windows" class="projet-details" style="display: none;">
+    <p><strong>Compétences mises en œuvre :</strong></p>
+    <ul>
+      <li>Téléchargement de l'image ISO officielle et création d'une machine virtuelle.</li>
+      <li>Installation complète du système d'exploitation <strong>Windows Server</strong>.</li>
+      <li>Configuration réseau de base, gestion des comptes administrateurs et des rôles essentiels.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Carte 3 : Vente en Boutique -->
+<div class="project-card">
+  <div class="project-icon">🛍️</div>
+  <h3>Vente en Boutique</h3>
+  <p>Accueil chaleureux des clients, conseil personnalisé, mise en valeur des articles et gestion efficace des ventes en boutique.</p>
+  <span class="tag">Commerce · Relation Client</span>
+
+  <button onclick="basculerDetail('detail-vente', this)" class="btn-projet">
+    Voir les détails
+  </button>
+  <div id="detail-vente" class="projet-details" style="display: none;">
+    <p><strong>Mon expérience terrain :</strong></p>
+    <ul>
+      <li>Accueil souriant, écoute des besoins et fidélisation de la clientèle.</li>
+      <li>Présentation et mise en valeur des produits en rayon.</li>
+      <li>Encaissement, suivi des ventes et organisation de l'espace de vente.</li>
+    </ul>
+  </div>
+</div>
+    <!-- Section Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Me Contacter</h2>
+        <p><strong>Nom :</strong> MAKINDI MOUNDELE Grâce Morchelle</p>
+<p><strong>Email :</strong> <a href="mailto:morchelle@icloud.com">morchelle@icloud.com</a></p>
+<p><strong>Téléphone :</strong> <a href="tel:+241066135629">+241 066 13 56 29</a></p>
+
+          <form id="contact-form" class="contact-form">
+            <input type="text" id="sender-name" placeholder="Votre nom" required>
+            <input type="email" id="sender-email" placeholder="Votre adresse e-mail" required>
+            <textarea id="sender-message" rows="4" placeholder="Votre message..." required></textarea>
+            <button type="submit" class="btn primary">Envoyer le message</button>
+            <p id="form-feedback" class="feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+<section id="cv" class="cv-section">
+  <div class="container">
+    <h2>Mon Curriculum Vitae</h2>
+    <p class="cv-subtitle">Retrouvez mon parcours académique et mes expériences en un coup d'œil.</p>
+
+    <div class="cv-container">
+      <!-- Bloc unique Expériences Clés -->
+      <div class="cv-preview">
+        <div class="cv-block">
+          <h3>💼 Expériences Clés</h3>
+          <ul>
+            <li><strong>Développement Web :</strong> Création de sites responsives (HTML, CSS, JS)</li>
+            <li><strong>Administration Système :</strong> Installation et configuration Windows Server</li>
+            <li><strong>Vente en Boutique :</strong> Conseil client, accueil et gestion des ventes</li>
+          </ul>
+        </div>
+      </div>
+<!-- Carte interactive : Projets après la Licence -->
+<div class="cv-download-card">
+  <div class="cv-icon">🚀✨</div>
+  <h3>Mes Projets après la Licence</h3>
+  <p>Découvrez mes ambitions académiques et entrepreneuriales pour la suite de mon parcours.</p>
+  
+  <button onclick="afficherProjetAvenir()" id="btn-avenir" class="btn-download">
+    Voir ce que je voudrais faire après licence
+  </button>
+
+  <!-- Zone de lecture directe (cachée au départ, s'ouvre au clic) -->
+  <div id="lecture-avenir" class="parcours-box" style="display: none;">
+    <h4>🌟 Mes Ambitions Post-Licence</h4>
+    <p>
+      Après l'obtention de ma Licence, j'aimerais poursuivre mes études en <strong>Master, précisément en Marketing et Communication</strong>, afin d'acquérir des compétences stratégiques solides.
+    </p>
+    <p>
+      En parallèle, je souhaite <strong>développer mon propre commerce</strong>, car le domaine commercial me passionne depuis toute petite.
+    </p>
+  </div>
+</div>
+      <!-- Carte interactive unique pour lire le parcours au clic -->
+      <div class="cv-download-card">
+        <div class="cv-icon">🎓📄</div>
+        <h3>Mon Parcours Scolaire</h3>
+        <p>Cliquez ci-dessous pour afficher et lire directement mon cursus académique.</p>
+        
+        <button onclick="afficherParcours()" id="btn-parcours" class="btn-download">
+          Veuillez télécharger mon parcours scolaire
+        </button>
+
+        <!-- Zone cachée qui s'ouvre uniquement au clic -->
+        <div id="lecture-parcours" class="parcours-box" style="display: none;">
+          <h4>📖 Cursus Académique — MAKINDI MOUNDELE Grâce Morchelle</h4>
+          <p>
+            Ayant obtenu un <strong>Baccalauréat série B d'office en 2024</strong>, Mademoiselle Morchelle a réussi la même année le concours d'entrée à l'<strong>Institut National des Sciences de Gestion (INSG)</strong>.
+          </p>
+          <p>
+            Elle y a entamé sa première année en <strong>Informatique de Gestion</strong>, poursuivi en deuxième année, et se trouve actuellement en <strong>troisième année (Licence 3) en 2026</strong>, tout en espérant obtenir sa licence par la grâce de Dieu.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+function afficherParcours() {
+  const zoneLecture = document.getElementById("lecture-parcours");
+  const bouton = document.getElementById("btn-parcours");
+
+  if (zoneLecture.style.display === "none") {
+    zoneLecture.style.display = "block";
+    bouton.textContent = "Masquer mon parcours scolaire";
+  } else {
+    zoneLecture.style.display = "none";
+    bouton.textContent = "Veuillez télécharger mon parcours scolaire";
+  }
+}
+</script>
+<script>
+function afficherParcours() {
+  const zoneLecture = document.getElementById("lecture-parcours");
+  const bouton = document.getElementById("btn-parcours");
+
+  if (zoneLecture.style.display === "none") {
+    zoneLecture.style.display = "block";
+    bouton.textContent = "Masquer mon parcours scolaire";
+  } else {
+    zoneLecture.style.display = "none";
+    bouton.textContent = "Veuillez télécharger mon parcours scolaire";
+  }
+}
+
+function afficherProjetAvenir() {
+  const zoneAvenir = document.getElementById("lecture-avenir");
+  const boutonAvenir = document.getElementById("btn-avenir");
+
+  if (zoneAvenir.style.display === "none") {
+    zoneAvenir.style.display = "block";
+    boutonAvenir.textContent = "Masquer mes projets après licence";
+  } else {
+    zoneAvenir.style.display = "none";
+    boutonAvenir.textContent = "Voir ce que je voudrais faire après licence";
+  }
+}
+</script>
+  <footer class="footer-morchelle">
+  <p>@morchelle — Tous droits réservés.</p>
+</footer>
+      
+          
+          
